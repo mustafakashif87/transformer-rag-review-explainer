@@ -64,7 +64,7 @@ Retrieval did **not** help. The target explanations follow a fixed template buil
 ## Repository
 
 ```
-├── i232583-NLP-Assignment3.ipynb   # full pipeline; run top to bottom
+├── review_rag_explainer.ipynb      # full pipeline; run top to bottom
 ├── models/
 │   ├── encoder.pt
 │   └── decoder.pt
